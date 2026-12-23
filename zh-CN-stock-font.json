@@ -1,0 +1,459 @@
+{
+  "board": "H97-PRO GAMER",
+  "bios": "2503",
+  "language": "chs",
+  "base_hii_sha256": "6798ca340cc67a2a068731d8f383e553db0d07c9b58ad9280b5b759f2621d976",
+  "status": "review only",
+  "changes": [
+    {
+      "id": 37,
+      "english_sha256": "4d41b79768567f03167eef0a0127bb87060e4f3f8c312b8d8d032a1065eaa871",
+      "text": "自动：按系统要求调整大小。\r\n全屏：放大图案。\r\n关闭：自检时不显示图案。"
+    },
+    {
+      "id": 38,
+      "english_sha256": "4d41b79768567f03167eef0a0127bb87060e4f3f8c312b8d8d032a1065eaa871",
+      "text": "自动：按系统要求调整大小。\r\n全屏：放大图案。\r\n关闭：自检时不显示图案。"
+    },
+    {
+      "id": 40,
+      "english_sha256": "2e8add219bca1df4bacc5eee241abcdfaa40df1278acb99aae6d96a6f512ef88",
+      "text": "仅初始化启动所需设备，加快自检。不影响传统 BBS 启动项。"
+    },
+    {
+      "id": 41,
+      "english_sha256": "940d2720007e21c4c97f394be3c05c7a6154ce7cf073f2a74548d1754970f0c6",
+      "text": "进入固件设置的等待时间"
+    },
+    {
+      "id": 42,
+      "english_sha256": "3e81032385680c6d491f7f69d01398caa0283ea1277cf42776cd9fd8ecc99779",
+      "text": "设置等待按键的秒数。设为 65535 时，系统会一直等待按键。"
+    },
+    {
+      "id": 47,
+      "english_sha256": "83c02d53457f2678b5a5d88724cc04bba64a263aaa7bb48fa81de25d6e4c093b",
+      "text": "启动项优先级"
+    },
+    {
+      "id": 80,
+      "english_sha256": "0e8b1ac0a84db7b27b449cfb4001de4d904dacec23d2012777d18d2558fb2941",
+      "text": "仅本次启动"
+    },
+    {
+      "id": 166,
+      "english_sha256": "e9e0068e9ea5ef4156f76f79d06720cb6dd45851908203cf89d02052fff9cd8a",
+      "text": "处理器设置"
+    },
+    {
+      "id": 167,
+      "english_sha256": "e9e0068e9ea5ef4156f76f79d06720cb6dd45851908203cf89d02052fff9cd8a",
+      "text": "设置处理器功能。"
+    },
+    {
+      "id": 219,
+      "english_sha256": "288c635989c00fd12ce5970cae3aec5b927239b85cc2a828ebf7ed2a59bc0901",
+      "text": "启用后，每个支持超线程的核心可运行两个逻辑线程。关闭后每个核心仅运行一个线程。"
+    },
+    {
+      "id": 226,
+      "english_sha256": "16d3460b878771810ed8890195b026eb596b098a341119663568c07d6e4f2a49",
+      "text": "启用的处理器核心数"
+    },
+    {
+      "id": 227,
+      "english_sha256": "53b7a871b070425ca755ad1a7e32bb911bd864a32e3b722b12add09cef840068",
+      "text": "选择每个处理器启用的核心数。"
+    },
+    {
+      "id": 234,
+      "english_sha256": "92797b4b4a544eb1966235c6aa1fa50d235b9c866f8577643cbd50c6e70539ac",
+      "text": "Intel 虚拟化技术（VT-x）"
+    },
+    {
+      "id": 235,
+      "english_sha256": "c34d5535e6f92b204affb50d2f4c769179fc7a0ce3afd02dda990e6a38e213dc",
+      "text": "允许虚拟机使用处理器的硬件虚拟化功能。设备直通还需平台支持 VT-d。"
+    },
+    {
+      "id": 310,
+      "english_sha256": "fd0fc7ec78aa95c53dc8592e86b8820b873b4c372b8d0d77877ea40a869a4d2f",
+      "text": "Turbo 加速模式"
+    },
+    {
+      "id": 311,
+      "english_sha256": "73fd8e6ce9fdcc8e1ab830bf38c9023003494ba1c306617d67031b4068978321",
+      "text": "温度、功耗和电流允许时，处理器可自动提高频率。"
+    },
+    {
+      "id": 326,
+      "english_sha256": "2ed49ad8f24ec51aa66440727470acffe13d08931c58a0231323c5e3271dfd92",
+      "text": "处理器空闲节能状态（C 状态）"
+    },
+    {
+      "id": 327,
+      "english_sha256": "983660c8e519cf99a7cebbe65fdb3924b5a2130759208e96802baa23b907f8cb",
+      "text": "空闲时让处理器进入低功耗状态。较深的状态通常更省电，但唤醒耗时可能更长。自动模式由系统按负载调节。"
+    },
+    {
+      "id": 422,
+      "english_sha256": "ded25966c5b155fd6ecb8f15e330a08b6c43b1e0a55c8882c0bd4fe211db1b4a",
+      "text": "交流电恢复后的电源状态"
+    },
+    {
+      "id": 423,
+      "english_sha256": "5cd0fdda3af555597c6780d3b8bb389c358c5f07cd9446e47a6b37d16418f72f",
+      "text": "选择断电后重新供电时，电脑保持关机、自动开机或恢复断电前的状态。"
+    },
+    {
+      "id": 478,
+      "english_sha256": "1559b9d277f155959ed5e055cab56cea07951f7b6c31019c2e69b32a1a727cbf",
+      "text": "芯片组存储设置"
+    },
+    {
+      "id": 479,
+      "english_sha256": "1559b9d277f155959ed5e055cab56cea07951f7b6c31019c2e69b32a1a727cbf",
+      "text": "设置芯片组连接的存储设备。"
+    },
+    {
+      "id": 480,
+      "english_sha256": "7e3ea3d7b2da69540a70fea2414120aae96d9a00c6249b6f9a4e823ffa394231",
+      "text": "SATA 控制器"
+    },
+    {
+      "id": 481,
+      "english_sha256": "8e3d737c72d03bb854fc044951842c9b7d1e5798b0658d8e521449dd420c569f",
+      "text": "关闭后，连接到此控制器的设备可能无法使用。"
+    },
+    {
+      "id": 482,
+      "english_sha256": "985350e28e8041e35518a4b74644ec92ef65c07f875ec92f8a6d1dbc81a1d707",
+      "text": "SATA 工作模式"
+    },
+    {
+      "id": 483,
+      "english_sha256": "9b603891f65877afc86b89fb089758069b2792e8217ab37830300666d040c277",
+      "text": "选择 SATA 工作模式。切换模式可能导致现有系统无法启动。"
+    },
+    {
+      "id": 709,
+      "english_sha256": "236d0d46d901c68029d06853c466a7654bac67192b2af3b9b227a11a09b29e16",
+      "text": "PCIe 链路节能（ASPM）"
+    },
+    {
+      "id": 710,
+      "english_sha256": "a9f321c19c680964cfe7e03b3d28793dd64fa59933ed94fc3f6392f668a9f816",
+      "text": "L1 比 L0s 更省电，但恢复时间更长。若数据传输出错，请恢复原设置。"
+    },
+    {
+      "id": 723,
+      "english_sha256": "856bb32a24c6db926b96de0eb24f8a2f32ab7eea68582bd52b0736628bdf403a",
+      "text": "DMI 链路节能控制"
+    },
+    {
+      "id": 724,
+      "english_sha256": "24815dd90bfc4d82d35c57193fce633eef58f50c030e0352f6cc344c7b64b2ac",
+      "text": "控制处理器与芯片组之间 DMI 链路两端的节能状态。"
+    },
+    {
+      "id": 1157,
+      "english_sha256": "e8b6a28f9f91ce533d05c9de7b03388ff784b49813a06a474bd6d8dbd4c3d1f4",
+      "text": "设备虚拟化（VT-d）"
+    },
+    {
+      "id": 1158,
+      "english_sha256": "da95d9a843175e2607657609f2a56a18826efc0f907e09719f51cc9ba20283f4",
+      "text": "为设备直通提供硬件支持。还需要处理器、芯片组及相关软件支持。"
+    },
+    {
+      "id": 1244,
+      "english_sha256": "856bb32a24c6db926b96de0eb24f8a2f32ab7eea68582bd52b0736628bdf403a",
+      "text": "DMI 链路节能控制"
+    },
+    {
+      "id": 1245,
+      "english_sha256": "f312d39660a98d1f5b5806c3e1c73753cb9925038c1c3cd7a2a7c72f72f7034c",
+      "text": "控制芯片组端的 DMI 链路节能。处理器端和芯片组端均启用后才能生效。"
+    },
+    {
+      "id": 1454,
+      "english_sha256": "51c62482d8abcf7fcbb0c7daf2dc6da69aa7a3a4b24de68e30deff2f388b1ae7",
+      "text": "设置内存相关参数。"
+    },
+    {
+      "id": 1546,
+      "english_sha256": "a39240f22dc64bb3a1c327b9384537345a66144441aa7be33d1994f9498c5471",
+      "text": "内存初始化快速启动（MRC）"
+    },
+    {
+      "id": 1547,
+      "english_sha256": "13193de3bdf6c984edf67771f6f77dd6622c0f72e99c7362c3aa09e17f68f98f",
+      "text": "启用后可跳过完整的内存初始化流程。更换内存或启动不稳定时可关闭此项。"
+    },
+    {
+      "id": 2148,
+      "english_sha256": "afe8a12837481f110f7e3fecbba8933c47f2060aa072a24a84521a22bb8a7547",
+      "text": "S.M.A.R.T. 硬盘故障警告。请立即备份数据并更换故障硬盘。"
+    },
+    {
+      "id": 2158,
+      "english_sha256": "68e212e611cab9efc69c2efc69cadd68a9b3a6cf040d054f78bc0e14e89870cc",
+      "text": "S.M.A.R.T. 状态检查"
+    },
+    {
+      "id": 2159,
+      "english_sha256": "8be3a69b83f5f2b2bac25386f75fb0f11da0f0795e25480b737e2775a701606b",
+      "text": "自检时检查硬盘状态并显示故障警告。未出现警告不代表硬盘一定正常。"
+    },
+    {
+      "id": 2278,
+      "english_sha256": "c432305d0cc8ec0a2df5203dbc10d53bcecea33112738b59de112d2d6ab7bc02",
+      "text": "处理器风扇调速（Q-Fan）"
+    },
+    {
+      "id": 2281,
+      "english_sha256": "124a64e67f0dd8deee0e6327c5ecb5fa59412ca90834a25f1b56ae915198782f",
+      "text": "处理器风扇调速方案"
+    },
+    {
+      "id": 2282,
+      "english_sha256": "82119ae0272b0c63bd630873f1a5497d6f4be10d54d63ee3bb679f66302fe6b6",
+      "text": "选择处理器风扇的调速方案。"
+    },
+    {
+      "id": 2377,
+      "english_sha256": "15abb452f05dc2025f8d8188e296dd5a559d51c73014cf5e3d7e61371cee21ad",
+      "text": "处理器风扇低转速警报阈值"
+    },
+    {
+      "id": 2378,
+      "english_sha256": "611864edc9c3de47c18629b87e2990f16a22b1f414ec4a8f8a9d37589bba3ad3",
+      "text": "风扇转速降至设定下限时发出警告。选择忽略只会停用警告，不会提高风扇转速。"
+    },
+    {
+      "id": 2520,
+      "english_sha256": "15a4f28ae2fed14ecde261582231b3cdb41c60272dcb4b8a7054588a458885e9",
+      "text": "调整内存时序。设置不当可能导致无法启动。"
+    },
+    {
+      "id": 3046,
+      "english_sha256": "fd0fc7ec78aa95c53dc8592e86b8820b873b4c372b8d0d77877ea40a869a4d2f",
+      "text": "Turbo 加速模式"
+    },
+    {
+      "id": 3047,
+      "english_sha256": "4c2b19fc87d7582fee915d2ca23a1febd4afd733c0540456b4d61286b0965cfb",
+      "text": "设置 Turbo 加速参数。"
+    },
+    {
+      "id": 3363,
+      "english_sha256": "be1ca84e4e727a538911e207b4714ca7ce3929855b635ed4150e91fe27390543",
+      "text": "配置安全启动及其信任密钥。更改前请确认系统启动方式并保存磁盘加密恢复密钥。"
+    },
+    {
+      "id": 3455,
+      "english_sha256": "80327d7a8df77a5327d727f2d25f02d2c926122cb8018df7610dc5d1d65e900d",
+      "text": "默认设置界面"
+    },
+    {
+      "id": 3456,
+      "english_sha256": "97c6346da845f404ac13d2b5720bfa3635e82b2d87b9a4e9a900ee84212cd961",
+      "text": "选择进入设置时默认使用 EZ 模式或高级模式。"
+    },
+    {
+      "id": 3512,
+      "english_sha256": "6137e60ec39e6bcb5fd8ede92fb7f5ae9fd779c794c20f681c629ead41127dff",
+      "text": "ErP 节能"
+    },
+    {
+      "id": 3513,
+      "english_sha256": "789e8450c5d3be7f7701657bd67e90fabe304cad5262e17201e19e4d6299cb61",
+      "text": "启用后，S5 关机时会关闭部分供电及其他 PME 唤醒选项。"
+    },
+    {
+      "id": 3527,
+      "english_sha256": "88457cc764a31ca623471e1cb0d96d4aea0026bc925a98d9fdc7d4cffa69dba7",
+      "text": "兼容性支持模块（CSM）"
+    },
+    {
+      "id": 3528,
+      "english_sha256": "b2a8b20ad3455f562bfcc1f13be8cfda249d0b23d211138790ffb0e6be789aeb",
+      "text": "自动：按启动设备和扩展卡选择兼容模式。\r\n启用：允许使用传统启动方式。\r\n关闭：仅使用 UEFI。仅支持传统启动的系统或扩展卡可能无法使用。"
+    },
+    {
+      "id": 3539,
+      "english_sha256": "f82876143212420197173abbcd85a41aa125debffa23c0ca145fae29cf936e31",
+      "text": "存储设备启动方式"
+    },
+    {
+      "id": 3540,
+      "english_sha256": "77594a68bc837d5e02b16d0bb32bb674d5aebdf7c259f1dcce703c840f8d2e55",
+      "text": "选择启动存储设备时优先使用的固件类型。此选项不会转换磁盘分区格式。"
+    },
+    {
+      "id": 3766,
+      "english_sha256": "67878e5a548d95c48e83b77f95bbe1c423d95294f1bf49e647e12ed975857708",
+      "text": "PCI 系统设置"
+    },
+    {
+      "id": 3767,
+      "english_sha256": "9dbacdd8219ea7e9423993715557cd3b5b237e89a24d0d4516c46a5d3a73bc32",
+      "text": "PCI 热插拔设置"
+    },
+    {
+      "id": 3792,
+      "english_sha256": "eafda784bc6b2a2e4100729fa31669180575c77cc43deea4a70418d6ee58b201",
+      "text": "4 GB 以上地址解码"
+    },
+    {
+      "id": 3793,
+      "english_sha256": "9936b2c644e9ccf3447b9950d10cf9ee879dd1def0b32e9ebd4047fc7e1768ab",
+      "text": "允许支持 64 位寻址的 PCI 设备使用 4 GB 以上的地址空间。此项不等于 ReBAR。"
+    },
+    {
+      "id": 3926,
+      "english_sha256": "a26000944b12b0231f860acf60ddf9f2d8d718dc52aa1547145116073bb3d217",
+      "text": "自检出错时等待按 F1"
+    },
+    {
+      "id": 3927,
+      "english_sha256": "4148da21f2f42b6bb0e16773ed81d8bff884950acda54a8e580ade1c3d370c33",
+      "text": "启用后，自检发现错误时暂停启动，等待按 F1。关闭此项不会修复错误。"
+    },
+    {
+      "id": 3928,
+      "english_sha256": "948401da156774e34cd3f35c782a3bb91cf23050897becbd8c0313f29d67e660",
+      "text": "开机自检延时"
+    },
+    {
+      "id": 3929,
+      "english_sha256": "149879f539c0720d53ce527f396f65758505491b05d038b4bf622f7b324e11a3",
+      "text": "增加正常启动时的等待时间，让您有时间按键进入设置。"
+    },
+    {
+      "id": 3930,
+      "english_sha256": "d62652ae65ad3d58eae14d2f0dd21077fbb4a67750e4924c6e8023da3f5332d0",
+      "text": "开机图案大小"
+    },
+    {
+      "id": 3931,
+      "english_sha256": "41c0e6149d3d28a1b2d9cfae3b7b06d92fda856d3bfe4c21d9458aaadf4792c6",
+      "text": "自动：按系统要求调整。\r\n全屏：放大开机图案。"
+    },
+    {
+      "id": 3932,
+      "english_sha256": "15e98e42fed2e453faf950036a829aab8a965a0ed46f50b1de1379670c5d1987",
+      "text": "Intel 初始化组件版本"
+    },
+    {
+      "id": 3933,
+      "english_sha256": "bc67d4ce60adf2068cfea97a104dae1f158ab3d392b12a78806cbd6fc4392656",
+      "text": "查看固件中各组件的参考代码版本。处理器项不代表微码版本，ME 项不代表 ME 固件版本。"
+    },
+    {
+      "id": 3934,
+      "english_sha256": "b94daf9564e133eda4d852c783435b0549a121561a3dffaf5351919952984b01",
+      "text": "处理器（CPU） 参考代码版本"
+    },
+    {
+      "id": 3935,
+      "english_sha256": "b94daf9564e133eda4d852c783435b0549a121561a3dffaf5351919952984b01",
+      "text": "处理器（CPU） 参考代码版本"
+    },
+    {
+      "id": 3937,
+      "english_sha256": "2d96a5be707716550404aa56bac4a00d335695af7d35f86ebac9b11532da50ea",
+      "text": "系统代理（SA） 参考代码版本"
+    },
+    {
+      "id": 3938,
+      "english_sha256": "2d96a5be707716550404aa56bac4a00d335695af7d35f86ebac9b11532da50ea",
+      "text": "系统代理（SA） 参考代码版本"
+    },
+    {
+      "id": 3940,
+      "english_sha256": "dec22deb6b91001ecaa2d159632fd30505de0a39cbc5f5938b24f46bd4b58e41",
+      "text": "芯片组（PCH） 参考代码版本"
+    },
+    {
+      "id": 3941,
+      "english_sha256": "dec22deb6b91001ecaa2d159632fd30505de0a39cbc5f5938b24f46bd4b58e41",
+      "text": "芯片组（PCH） 参考代码版本"
+    },
+    {
+      "id": 3943,
+      "english_sha256": "b079fb4583239bf8d6425631024da09015db394d35b06dd512063f4678fc7252",
+      "text": "电源管理（ACPI） 参考代码版本"
+    },
+    {
+      "id": 3944,
+      "english_sha256": "b079fb4583239bf8d6425631024da09015db394d35b06dd512063f4678fc7252",
+      "text": "电源管理（ACPI） 参考代码版本"
+    },
+    {
+      "id": 3946,
+      "english_sha256": "14bd6f7c7e5c03a5a945d07e6edd27e2f22e4f867f9381f028d6264c7629b6df",
+      "text": "Intel ME 参考代码版本"
+    },
+    {
+      "id": 3947,
+      "english_sha256": "14bd6f7c7e5c03a5a945d07e6edd27e2f22e4f867f9381f028d6264c7629b6df",
+      "text": "Intel ME 参考代码版本"
+    },
+    {
+      "id": 3949,
+      "english_sha256": "dabfbcdf9934bb3d99b28c07d6c5cfbcbc53cf5d7a722e63e6e8cc1c33920b16",
+      "text": "数字温度传感器（DTS） 参考代码版本"
+    },
+    {
+      "id": 3950,
+      "english_sha256": "dabfbcdf9934bb3d99b28c07d6c5cfbcbc53cf5d7a722e63e6e8cc1c33920b16",
+      "text": "数字温度传感器（DTS） 参考代码版本"
+    },
+    {
+      "id": 3952,
+      "english_sha256": "bf1adefa161971b8b1458f1d131ee3e49bd8313f45d0a9601ac349b4ec2c8fa1",
+      "text": "快速存储技术（RST） 参考代码版本"
+    },
+    {
+      "id": 3953,
+      "english_sha256": "bf1adefa161971b8b1458f1d131ee3e49bd8313f45d0a9601ac349b4ec2c8fa1",
+      "text": "快速存储技术（RST） 参考代码版本"
+    },
+    {
+      "id": 3957,
+      "english_sha256": "837281577b3c12680f903d555ee589f6bdc1a651b4c74eff9c495232f30bd55e",
+      "text": "快速启动时的 USB 支持"
+    },
+    {
+      "id": 3958,
+      "english_sha256": "e8a2173c11fd51fdd3aa377442a8e6e9acb360620be3e712db40f1eab93c8f10",
+      "text": "关闭：进入操作系统前无法使用 USB 设备。\r\n完整初始化：自检时初始化所有 USB 设备，耗时较长。\r\n部分初始化：仅检测连接键盘和鼠标的端口。"
+    },
+    {
+      "id": 3963,
+      "english_sha256": "99ffdcf2d42390cc3f5320a00acfc83bcd30bb0291db9badd66d82a7c7fb221c",
+      "text": "自检时加载网络协议栈"
+    },
+    {
+      "id": 3964,
+      "english_sha256": "7bf35ea20f5c4b571f8c1c59dd8cc11e53c0b3e3296fbeac54d64fc1ab3484e8",
+      "text": "网络启动需要在自检时加载网络协议栈。请先在高级菜单的网络协议栈设置中启用网络协议栈。"
+    },
+    {
+      "id": 3975,
+      "english_sha256": "c1841b28b50c0101712329db296654522db4b29baa0dede85c073853896a8f9c",
+      "text": "Windows UEFI 模式：用于支持微软安全启动的系统。\r\n其他操作系统：用于传统启动或不兼容的系统。"
+    },
+    {
+      "id": 4088,
+      "english_sha256": "5f7c2d61b93b0f71b922d52623e78c9d47690cf101db37cb108372f6e5a760a1",
+      "text": "NVMe 设备设置"
+    },
+    {
+      "id": 4089,
+      "english_sha256": "31d3bca65b80918d7ad2a4afee4635bea2ea5209cdc97c2ebced96bbbd67da70",
+      "text": "查看或配置 NVMe 设备。"
+    }
+  ]
+}
