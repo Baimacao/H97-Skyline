@@ -51,9 +51,9 @@ python tools/h97_hii_scan.py D:\path\to\private-V20.bin
 - `docs/rev1-prototype.md` — ReBAR 菜单原型的精确字节改动、静态证据、未知风险。
 - `docs/asus-open-issues-and-modern-bios.md` — 官方固件实读、公开缺陷证据、现代 BIOS 对照与路线。
 - `docs/successor-updates-and-overclocking.md` — 后续 ASUS 产品官方微码更新（H97M-PLUS 3602 rev0x24/0x1D）及 H97-PRO GAMER 供电、芯片组、当前 Xeon 锁频与安全超频边界。
-- `docs/mc-rev24-official-sibling.md` — 用后继 ASUS 官方 rev0x24 制作离线实验候选的记录（私有二进制不分发，静态黄灯、未实机）。
-- `docs/diy-preparation-and-overclocking.md` — 原生1080p为何不可靠改图实现、换K系/现有Xeon的DIY准备与风险边界。
-- `tools/h97_hii_scan.py`、`tools/ifr_struct.py` — 可运行的只读扫描工具。
+- `docs/real-world-diy-cases-and-tuning.md` — 同代 H97/Xeon 实机案例、同功能优化线索与高风险边界；文末附后续菜单核对更正（`Maximum Turbo` 字面项未在官方 H97-PRO/GAMER Setup 串中找到；公开可复现步骤为 CPU Core Ratio → Sync All Cores）。
+- `docs/all-core-turbo-and-undervolt-targets.md` — 在 V20 Setup IFR 中逐项核对 Turbo Mode、ASUS MultiCore Enhancement、CPU Ratio Tuner、CPU Core Ratio、CPU Core/Cache Voltage 的选项、默认、偏移与可见条件；给出 E3-1275 v3 回家实测目标、顺序与证据限制。
+- `tools/h97_hii_scan.py`、`tools/ifr_struct.py` — 可运行的只读扫描工具；`tools/h97-baseline-snapshot.ps1` — Windows 只读基线快照（BIOS/CPU/内存频率/微码修订/近期 WHEA 与 BugCheck 事件），不改任何设置。
 
 ## 安全与使用边界
 

@@ -36,3 +36,12 @@
 2. **风险仍实**：先保留默认/恢复点，记录默认全核频率、VID、功耗、温度、WHEA；如果V20菜单有Turbo Mode自动/最大档，先试官方界面小步，不先写自定义MSR驱动；电压只做小偏置并长稳/轻载/睡眠恢复正常后采用。若遇WHEA/蓝屏/无法启动，回默认/清CMOS恢复；不拿邻居数值当目标硬套。
 3. **同功能优化优先级**：全核Turbo/降压（现有工具优先，准备实机）；官方后继微码rev0x24（已做离线候选）；ReBAR可见菜单及真实分配（rev1离线）；Intel ME/RST/GOP等整包更新仅做审计，本板不混刷；X99动态驱动/微码绕过只参考不照搬。
 4. 上述案例没改变当前实机原厂2503、未OC、未改压的状态。
+
+## 补充核对与更正（2026-12-28 后续只读检查）
+
+随后逐字核对 Hardwareluxx 原帖并下载比对 ASUS H97-PRO 官方 BIOS（2001/2202/2510/2906）与 V20 Setup IFR 后，对第 1 节“Turbo Mode → Maximum Turbo”作以下限定：
+
+- 原帖 #21 Ravenholm 确实自述 `turbo modus-> maximaler turbo`；但同帖 #24（2015-01-23）syntanic 用同板 H97 PRO + 同 U E3-1231v3 表示**找不到该项**；#25 SkyL1nE 给出 `Ai Tweaker → Core Ratio → Sync All Cores → 在 1st Core 填 38`，#26 syntanic 确认“工作得非常好”。
+- ASUS H97-PRO 官方 2001、2202、2510、2906 的 Setup en-US 字符串里 `Maximum Turbo`、`Max Turbo` 命中均为 0，`Turbo Mode` 题目均为 Disabled/Enabled；V20 同样如此。H97-PRO 2906 与 V20 的 `ASUS MultiCore Enhancement` 都被 `SUPPRESS_IF TRUE` 隐藏，选项仅 Auto/Disabled。
+- 因此，公开可复现的菜单路线以 **CPU Ratio Tuner（非 K 辅助，待实机确认可见）+ CPU Core Ratio → Sync All Cores → 1st Core Ratio Limit = 最大 Turbo 倍率（E3-1231v3 为 38，E3-1275v3 先试 39）** 为准；“Maximum Turbo”只是单帖自述，不能当成本固件字面选项。详见 `docs/all-core-turbo-and-undervolt-targets.md`（本地 `全核Turbo与降压目标研究-20261228.md`）。
+- 补充风险：原帖另有 Gadexl 在 #27/#32/#40 报告全核实测功耗最多约 +18%、散热不足时 100°C 降频、3DMark 仅约 +1.5%；说明全核 Turbo 的收益依负载与散热而变，不是通用大提速。
