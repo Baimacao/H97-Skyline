@@ -51,6 +51,8 @@ python tools/h97_hii_scan.py D:\path\to\private-V20.bin
 - `docs/rev1-prototype.md` — ReBAR 菜单原型的精确字节改动、静态证据、未知风险。
 - `docs/asus-open-issues-and-modern-bios.md` — 官方固件实读、公开缺陷证据、现代 BIOS 对照与路线。
 - `docs/successor-updates-and-overclocking.md` — 后续 ASUS 产品官方微码更新（H97M-PLUS 3602 rev0x24/0x1D）及 H97-PRO GAMER 供电、芯片组、当前 Xeon 锁频与安全超频边界。
+- `docs/mc-rev24-official-sibling.md` — 用后继 ASUS 官方 rev0x24 制作离线实验候选的记录（私有二进制不分发，静态黄灯、未实机）。
+- `docs/diy-preparation-and-overclocking.md` — 原生1080p为何不可靠改图实现、换K系/现有Xeon的DIY准备与风险边界。
 - `tools/h97_hii_scan.py`、`tools/ifr_struct.py` — 可运行的只读扫描工具。
 
 ## 安全与使用边界
