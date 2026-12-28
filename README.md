@@ -15,3 +15,10 @@ ASUS H97-PRO GAMER 2503 非官方中文校订与 UEFI 主题研究。**本仓库
 ## 美术来源
 
 人物为《蔚蓝档案》千禧科学学园真理部的音濑小玉。取自 [Kivo 角色图鉴 · 初始立绘](https://kivo.wiki/data/character/212?mode=appreciation) 的 kotama_spr_HD（图集 1400），按图集坐标拼合全身并提取剪影，光环单独着色。开机图使用项目发起人提供的 ASUSTek 风格化标志。角色、原画及商标的权利归各自权利人所有。本项目与官方无隶属或背书关系，不对第三方资产另行授予许可。
+
+
+---
+
+## BIOS 深度解析（2026-12-28）
+
+新增子目录 [bios-deep-dive/](bios-deep-dive/)：ASUS H97-PRO GAMER 2503 的离线逆向笔记、可运行的只读 HII 扫描工具，以及未实机的 ReBAR Setup 菜单原型记录。包含官方 2503 主/legacy 微码实读、Above4G/USB3 与 64 位 BAR 相关上游补丁证据、现代 ASUS BIOS 能力对照和后续优化优先级。**纯研究资料，不含固件二进制、字体、备份或刷写器；原型均未在实机验证。**
